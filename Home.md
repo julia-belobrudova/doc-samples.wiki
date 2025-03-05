@@ -8,6 +8,10 @@ Table of Contents
 
 [AI/ML Model Deployment & MLOps](https://github.com/julia-belobrudova/doc-samples/wiki/What-a-Tech-Writer-May-Document-When-Working-with-a-Principal-Platform-Architect#3-aiml-model-deployment--mlops)
 
+> Good Examples:
+* [Wiki 1](https://github.com/maryna-kuriatnyk/test_for_wiki_pages.wiki.git)
+* [Wiki2](https://github.com/melodyplan/wiki_page_example.wiki.git)
+
 
 
 
