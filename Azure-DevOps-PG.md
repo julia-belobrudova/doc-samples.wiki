@@ -150,3 +150,6 @@ XXXX employs Azure DevOps governance tools to maintain security and compliance:
 - **Documentation**: The user can maintain up-to-date Deployment Plans in the Azure DevOps Wiki to align with organizational processes.
 
 ![just an example](https://github.com/julia-belobrudova/doc-samples/blob/main/Dashboards.png)
+
+[Email Me](mailto:email@example.com)
+
