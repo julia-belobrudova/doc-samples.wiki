@@ -3,6 +3,13 @@
 >When working with a Principal Platform Architect for Global Data and AI (GDAI), a technical writer is responsible for documenting the platform's architecture, data workflows, AI/ML infrastructure, and best practices to ensure clarity for engineers, stakeholders, and business teams.  
 
 ---
+TOC
+
+[Platform Architecture & Infrastructure](#Platform-Architecture-&-Infrastructure)
+
+[Scalability & Performance Optimization](#Scalability-&-Performance-Optimization)
+
+[AI/ML Model Deployment & MLOps](#AI/ML-Model-Deployment-&-MLOps)
 
 **1. Platform Architecture & Infrastructure**  
 
