@@ -5,13 +5,13 @@
 ---
 TOC
 
-[Platform Architecture & Infrastructure](#Platform-Architecture-&-Infrastructure)
+[Platform Architecture & Infrastructure](#1-platform-architecture--infrastructure)
 
-[Scalability & Performance Optimization](#Scalability-&-Performance-Optimization)
+[Scalability & Performance Optimization](#2-scalability--performance-optimization)
 
-[AI/ML Model Deployment & MLOps](#AI/ML-Model-Deployment-&-MLOps)
+[AI/ML Model Deployment & MLOps](#3-aiml-model-deployment--mlops)
 
-**1. Platform Architecture & Infrastructure**  
+# **1. Platform Architecture & Infrastructure**  
 
 Documents to Create:  
 - High-Level Architecture Overview – Diagrams and descriptions of how the Data & AI platform is structured.  
@@ -25,7 +25,7 @@ Example: High-Level Architecture Documentation
 
 ---
 
-**2. Scalability & Performance Optimization**  
+# **2. Scalability & Performance Optimization**  
 
 Documents to Create:  
 - Auto-Scaling & Load Balancing – Guidelines for how the platform scales based on workload.  
@@ -40,7 +40,7 @@ AutoScalingPolicy:
 
 ---
 
-**3. AI/ML Model Deployment & MLOps**  
+# **3. AI/ML Model Deployment & MLOps**  
 
 Documents to Create:  
 - ML Pipeline Documentation – How models are trained, deployed, and monitored in production.  
