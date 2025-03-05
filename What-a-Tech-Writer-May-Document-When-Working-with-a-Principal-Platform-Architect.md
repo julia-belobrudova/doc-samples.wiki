@@ -9,9 +9,9 @@ TOC
 
 [Scalability & Performance Optimization](#2-scalability--performance-optimization)
 
-[Scalability Performance Optimization](#scalability--performance-optimization)
+* [Scalability Performance Optimization](#scalability--performance-optimization)
 
-[Scalability Performance Optimization](#scalability--performance-optimization-1)
+* [Scalability Performance Optimization](#scalability--performance-optimization-1)
 
 [AI/ML Model Deployment & MLOps](#3-aiml-model-deployment--mlops)
 
