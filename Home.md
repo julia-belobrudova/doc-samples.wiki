@@ -12,6 +12,8 @@ Table of Contents for
 > Good Examples:
 * [Wiki 1](https://github.com/maryna-kuriatnyk/test_for_wiki_pages.wiki.git)
 * [Wiki2](https://github.com/melodyplan/wiki_page_example.wiki.git)
+* [Wiki 3](https://github.com/emilyschaedle/urban-bassoon.wiki.git)
+* [Wiki 4](https://github.com/MartaGyurova/tech-docu.wiki.git)
 
 
 
