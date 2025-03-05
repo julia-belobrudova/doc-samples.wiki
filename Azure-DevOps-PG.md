@@ -153,3 +153,7 @@ XXXX employs Azure DevOps governance tools to maintain security and compliance:
 
 [Email Me](mailto:email@example.com)
 
+
+![another example](https://github.com/julia-belobrudova/doc-samples/blob/main/Untitled%202.png)
+
+
