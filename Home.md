@@ -1,4 +1,9 @@
 # Technical Writer's Reference Guide: Git and GitHub
+[GitHub](https://github.com)
+
+[AWS Cloud](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://aws.amazon.com/&ved=2ahUKEwjXmdrIrPOLAxVK2AIHHcfJAO0QFnoECB0QAQ&usg=AOvVaw10TqNx6EBJNugFGyuTZwOa)
+
+>Note:
 
 ## Chapter 1: Differences Between Git and GitHub
 ### Git
