@@ -148,3 +148,5 @@ XXXX employs Azure DevOps governance tools to maintain security and compliance:
 - **Traceability**: The user can link all deployment activities to Azure DevOps work items for comprehensive tracking.
 - **Pipeline Automation**: The user can utilize deployment tags and pipelines to reduce manual intervention.
 - **Documentation**: The user can maintain up-to-date Deployment Plans in the Azure DevOps Wiki to align with organizational processes.
+
+![just an example](https://github.com/julia-belobrudova/doc-samples/blob/main/Dashboards.png)
