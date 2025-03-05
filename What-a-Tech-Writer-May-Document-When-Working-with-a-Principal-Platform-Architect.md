@@ -9,7 +9,13 @@ TOC
 
 [Scalability & Performance Optimization](#2-scalability--performance-optimization)
 
+[Scalability Performance Optimization](#scalability--performance-optimization)
+
+[Scalability Performance Optimization](#scalability--performance-optimization-1)
+
 [AI/ML Model Deployment & MLOps](#3-aiml-model-deployment--mlops)
+
+
 
 # **1. Platform Architecture & Infrastructure**  
 
@@ -26,6 +32,8 @@ Example: High-Level Architecture Documentation
 ---
 
 # **2. Scalability & Performance Optimization**  
+## Scalability & Performance Optimization** 
+### Scalability & Performance Optimization** 
 
 Documents to Create:  
 - Auto-Scaling & Load Balancing – Guidelines for how the platform scales based on workload.  
