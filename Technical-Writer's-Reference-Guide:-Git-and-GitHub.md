@@ -124,6 +124,3 @@ GitHub Wiki is a feature that allows users to create documentation using Markdow
   - Click **New Page** to create a structured document.
   - Use Markdown to format content and link pages together.
   - GitHub Wiki provides version history, allowing you to track edits over time.
-
-By following these practices, technical writers can effectively manage and publish documentation using Git and GitHub.
-
